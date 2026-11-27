@@ -94,6 +94,7 @@ it, build the web app and open `/changelog`.
 
 ## CI/CD and GitHub Actions Resource Standards
 
-1. **Trigger & Path Filtering**: Workflows ignore changes to markdown, documentation (`docs/**`), and repository meta files.
+1. **Trigger & Path Filtering**: Workflows ignore non-runtime meta files (`README.md`, `LICENSE`, `.gitignore`). Never blanket-ignore `.github/**` or application content.
 2. **Concurrency Control**: Concurrency groups with `cancel-in-progress: true` prevent redundant queued runs on rapid commits.
 3. **Timeouts**: Jobs must declare explicit timeouts (`timeout-minutes: 20`).
+

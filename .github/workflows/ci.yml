@@ -3,19 +3,13 @@ on:
   push:
     branches: [main]
     paths-ignore:
-      - 'docs/**'
-      - '**.md'
-      - '.github/**'
-      - '!.github/workflows/ci.yml'
+      - 'README.md'
       - 'LICENSE'
       - '.gitignore'
   pull_request:
     branches: [main]
     paths-ignore:
-      - 'docs/**'
-      - '**.md'
-      - '.github/**'
-      - '!.github/workflows/ci.yml'
+      - 'README.md'
       - 'LICENSE'
       - '.gitignore'
 
