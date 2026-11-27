@@ -90,3 +90,10 @@ it, build the web app and open `/changelog`.
   rather than with `git add -A`.
 - **Security contact** for reports: `hi@openuptime.app`. Never put real credentials, tokens or customer data in the
   repository, tests or fixtures.
+
+
+## CI/CD and GitHub Actions Resource Standards
+
+1. **Trigger & Path Filtering**: Workflows ignore changes to markdown, documentation (`docs/**`), and repository meta files.
+2. **Concurrency Control**: Concurrency groups with `cancel-in-progress: true` prevent redundant queued runs on rapid commits.
+3. **Timeouts**: Jobs must declare explicit timeouts (`timeout-minutes: 20`).
